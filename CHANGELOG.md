@@ -1,3 +1,8 @@
+## 0.32.0
+
+- Version bump to match the Fishjam web SDK release; no API changes.
+- Fix the repository links shown on pub.dev.
+
 ## 0.31.0
 
 Initial release.
